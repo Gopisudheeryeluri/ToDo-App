@@ -1,0 +1,105 @@
+
+.page{
+    background-color: rgb(91, 3, 91);
+    color: white;
+    /* display: flex; */
+    /* justify-content: center; */
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+    min-height: 100vh;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace
+}
+
+.header-content{
+    margin: 0 auto;
+    /* border: 1px solid black; */
+    padding: 20px;
+}
+
+.header-input{
+    margin: 0 auto;
+    margin-left: 10px;
+}
+
+.input{
+    width: 50%;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+}
+.input:focus{
+    outline: none;
+    /* border: 1px solid rgb(2, 2, 255); */
+}
+
+.add-btn{
+    padding: 10px;
+    border-radius: 20px;
+    margin-left: 10px;
+    cursor: pointer;
+    border: none;
+    
+}
+
+.add-btn:active {
+    background-color: #9a08ee; /* Changes the button color to a darker shade when pressed */
+    transform: scale(0.97);    /* Slightly shrinks the button to give a "pressed" effect */
+    box-shadow: 0 1px 4px rgba(0,0,0,0.18); /* Reduces the shadow for a more "sunken" look */
+}
+.tasks{
+    margin-top: 10px;
+}
+.task-list{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid black;
+    width: 70%;
+    margin: 0 auto;
+    border-radius: 30px;
+    align-items: center;
+    background-color: black;
+}
+
+ul{
+    /* margin: auto 0; */
+}
+li{
+    list-style: none;
+}
+
+.edit-btn{
+    padding: 10px;
+    border-radius: 20px;
+    margin-left: 10px;
+    cursor: pointer;
+    border: none;
+    background-color: rgb(2, 2, 255);
+    color: white;
+    width: 50px;
+    /* height: 40px; */
+}
+.done-btn{
+    padding: 10px;
+    border-radius: 20px;
+    margin-left: 10px;
+    cursor: pointer;
+    border: none;
+    background-color: rgb(2, 2, 255);
+    color: white;
+    width: 50px;
+    /* height: 40px; */
+    margin-right: 20px;
+    
+}
+
+.edit-btn:active, .done-btn:active{
+    background-color: #6c2eb7; /* Example: change background color on hover */
+    box-shadow: 0 1px 4px rgba(0,0,0,0.18); /* Optional: add a shadow */
+     transform: scale(0.97);
+}
+.done{
+    font-size: 25px;
+    margin-right: 20px;
+}
