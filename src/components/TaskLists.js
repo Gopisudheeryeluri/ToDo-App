@@ -9,14 +9,19 @@ const TaskLists =(props) => {
     const doneTask = () => {
         setFlag(true);
     }
+    const onDelete = () => {
+        props.onDeleteTask(task);
+    }
     return (
     <div className="task-list">  
         <ul>
             <li>{task.input}</li>
         </ul>
-        <div className='btn'>
+        <div>
             {flag ? null : <button className="edit-btn" onClick={onEditTask}>Edit</button>}
-            {flag ? <div className='done'> ✅ </div>: <button className="done-btn" onClick={doneTask}>Done</button>}
+            {flag ? null : <button className="delete-btn" onClick={onDelete}>Delete</button>}
+            {flag ? <div className='done'>✅</div> : <button className="done-btn" onClick={doneTask}>Done</button>}
+            
         </div> 
      </div> 
     )

@@ -94,12 +94,24 @@ li{
     
 }
 
-.edit-btn:active, .done-btn:active{
+.edit-btn:active, .done-btn:active, .delete-btn:active{
     background-color: #6c2eb7; /* Example: change background color on hover */
     box-shadow: 0 1px 4px rgba(0,0,0,0.18); /* Optional: add a shadow */
      transform: scale(0.97);
 }
+
 .done{
     font-size: 25px;
     margin-right: 20px;
+}
+.delete-btn{
+    padding: 10px;
+    border-radius: 20px;
+    margin-left: 10px;
+    cursor: pointer;
+    border: none;
+    background-color: rgb(2, 2, 255);
+    color: white;
+    width: 55px;
+    /* height: 40px; */
 }

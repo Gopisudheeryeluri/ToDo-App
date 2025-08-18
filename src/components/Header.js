@@ -39,6 +39,13 @@ const Header = () => {
         setEditId(task.id); // Set the index of the task being edited
     }
 
+    const onDeleteTask = (task) => {
+        const updatedToDos = todos.filter((todo) => {
+            return task.id !== todo.id;
+        })
+        setTodos(updatedToDos);
+    }
+
     return (
         <div className="page">
             <div>
@@ -57,6 +64,7 @@ const Header = () => {
                             task = {todo}
                             index = {index}
                             onEditTask = {onEditTask} //callback function
+                            onDeleteTask = {onDeleteTask} //callback function
                         /> 
                     </div>
                     )
